@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A120E"/>
+      <stop offset="45%" stop-color="#3D2418"/>
+      <stop offset="100%" stop-color="#7A1F3D"/>
+    </linearGradient>
+    <radialGradient id="glow4" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#F5D485" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F5D485" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#g4)"/>
+  <rect width="600" height="800" fill="url(#glow4)"/>
+  <g opacity="0.5" stroke="#D4A657" stroke-width="1.5" fill="none">
+    <path d="M300 380 C300 360, 270 340, 250 360 C230 380, 240 410, 300 450 C360 410, 370 380, 350 360 C330 340, 300 360, 300 380 Z"/>
+  </g>
+  <text x="300" y="500" font-family="Georgia, serif" font-size="20" fill="#E8DCC8" text-anchor="middle" opacity="0.55">Photo 4</text>
+  <text x="300" y="528" font-family="Georgia, serif" font-size="13" fill="#D4A657" text-anchor="middle" opacity="0.5">replace in /public/images</text>
+</svg>
